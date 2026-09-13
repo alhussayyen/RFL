@@ -10,7 +10,7 @@ const RFL = {
   email: "Rfl.cofe@gmail.com",
   instagram: "https://www.instagram.com/rfl.ksa/",
   tiktok: "https://www.tiktok.com/@rfl.ksa/",
-  location: "https://maps.app.goo.gl/b2yM5hYrTzJuRUnF6?g_st=iw"
+  location: "https://maps.app.goo.gl/89Z336zke2pvXUrm7?g_st=iw"
 };
 
 (function initRFL(){
